@@ -277,11 +277,24 @@
         {
             "status": "Steady",
             "rank": 22,
+            "title": "Dino's Christmas",
+            "artist": "Dean Martin",
+            "image": "https://charts-static.billboard.com/img/2023/11/dean-martin-000-dinoschristmas-ey6-180x180.jpg",
+            "last_week": null,
+            "peak_position": 22,
+            "weeks_on_chart": null,
+            "debut_position": 180,
+            "debut_date": "2023-12-23",
+            "peak_date": "2026-12-19"
+        },
+        {
+            "status": "Steady",
+            "rank": 23,
             "title": "Christmas Essentials",
             "artist": "Perry Como",
             "image": "https://charts-static.billboard.com/img/2026/11/289289302007cover1500-mlib1500x1500300dpirgb100q50j-180x180.jpg",
             "last_week": null,
-            "peak_position": 22,
+            "peak_position": 23,
             "weeks_on_chart": null,
             "debut_position": 192,
             "debut_date": "2026-11-28",
@@ -289,7 +302,7 @@
         },
         {
             "status": "Steady",
-            "rank": 23,
+            "rank": 24,
             "title": "Last Christmas (Soundtrack)",
             "artist": "George Michael& Wham!",
             "image": "https://charts-static.billboard.com/img/2019/11/george-michael-000-lastchristmassoundtrack-spu-180x180.jpg",
@@ -302,7 +315,7 @@
         },
         {
             "status": "Steady",
-            "rank": 24,
+            "rank": 25,
             "title": "Take Care",
             "artist": "Drake",
             "image": "https://charts-static.billboard.com/img/2011/12/drake-v3o-takecare-7bj-180x180.jpg",
@@ -315,7 +328,7 @@
         },
         {
             "status": "Steady",
-            "rank": 25,
+            "rank": 26,
             "title": "The Best Of Bobby Helms",
             "artist": "Bobby Helms",
             "image": "https://charts-static.billboard.com/img/2019/12/bobby-helms-elv-thebestofbobbyhelms-f7r-180x180.jpg",
@@ -325,19 +338,6 @@
             "debut_position": 58,
             "debut_date": "2019-12-21",
             "peak_date": "2023-01-07"
-        },
-        {
-            "status": "Re-Entry",
-            "rank": 26,
-            "title": "The Dean Martin Christmas Album",
-            "artist": "Dean Martin",
-            "image": "https://charts-static.billboard.com/img/2017/12/dean-martin-mm0-180x180.jpg",
-            "last_week": null,
-            "peak_position": 18,
-            "weeks_on_chart": null,
-            "debut_position": 186,
-            "debut_date": "2017-12-23",
-            "peak_date": "2026-01-03"
         },
         {
             "status": "Steady",
@@ -1356,19 +1356,6 @@
         {
             "status": "Steady",
             "rank": 105,
-            "title": "Lost Weekend",
-            "artist": "Phoebe Bridgers",
-            "image": "https://charts-static.billboard.com/img/2026/08/lost-weekendpvg-180x180.jpg",
-            "last_week": null,
-            "peak_position": 2,
-            "weeks_on_chart": null,
-            "debut_position": 2,
-            "debut_date": "2026-08-29",
-            "peak_date": "2026-08-29"
-        },
-        {
-            "status": "Steady",
-            "rank": 106,
             "title": "Long Way Home",
             "artist": "Stella Lefty",
             "image": "https://charts-static.billboard.com/img/2026/08/long-way-homeeqi-180x180.jpg",
@@ -1378,6 +1365,19 @@
             "debut_position": 11,
             "debut_date": "2026-09-05",
             "peak_date": "2026-09-05"
+        },
+        {
+            "status": "Steady",
+            "rank": 106,
+            "title": "Lost Weekend",
+            "artist": "Phoebe Bridgers",
+            "image": "https://charts-static.billboard.com/img/2026/08/lost-weekendpvg-180x180.jpg",
+            "last_week": null,
+            "peak_position": 2,
+            "weeks_on_chart": null,
+            "debut_position": 2,
+            "debut_date": "2026-08-29",
+            "peak_date": "2026-08-29"
         },
         {
             "status": "Steady",
@@ -1460,19 +1460,6 @@
         {
             "status": "Steady",
             "rank": 113,
-            "title": "Journey's Greatest Hits",
-            "artist": "Journey",
-            "image": "https://charts-static.billboard.com/img/1988/12/journey-0b3-journeysgreatesthits-x0r-180x180.jpg",
-            "last_week": null,
-            "peak_position": 10,
-            "weeks_on_chart": null,
-            "debut_position": 87,
-            "debut_date": "1988-12-03",
-            "peak_date": "1989-02-11"
-        },
-        {
-            "status": "Steady",
-            "rank": 114,
             "title": "T R A P S O U L",
             "artist": "Bryson Tiller",
             "image": "https://charts-static.billboard.com/img/2015/10/bryson-tiller-5ez-trapsoul-67c-180x180.jpg",
@@ -1482,6 +1469,19 @@
             "debut_position": 11,
             "debut_date": "2015-10-17",
             "peak_date": "2016-01-30"
+        },
+        {
+            "status": "Steady",
+            "rank": 114,
+            "title": "Journey's Greatest Hits",
+            "artist": "Journey",
+            "image": "https://charts-static.billboard.com/img/1988/12/journey-0b3-journeysgreatesthits-x0r-180x180.jpg",
+            "last_week": null,
+            "peak_position": 10,
+            "weeks_on_chart": null,
+            "debut_position": 87,
+            "debut_date": "1988-12-03",
+            "peak_date": "1989-02-11"
         },
         {
             "status": "Steady",
@@ -1876,19 +1876,6 @@
         {
             "status": "Steady",
             "rank": 145,
-            "title": "Dino's Christmas",
-            "artist": "Dean Martin",
-            "image": "https://charts-static.billboard.com/img/2023/11/dean-martin-000-dinoschristmas-ey6-180x180.jpg",
-            "last_week": null,
-            "peak_position": 54,
-            "weeks_on_chart": null,
-            "debut_position": 180,
-            "debut_date": "2023-12-23",
-            "peak_date": "2026-01-03"
-        },
-        {
-            "status": "Steady",
-            "rank": 146,
             "title": "2014 Forest Hills Drive",
             "artist": "J. Cole",
             "image": "https://charts-static.billboard.com/img/2014/12/j-cole-rta-2014foresthillsdrive-4z4-180x180.jpg",
@@ -1901,7 +1888,7 @@
         },
         {
             "status": "Re-Entry",
-            "rank": 147,
+            "rank": 146,
             "title": "It's Officially Christmas: The Double Album",
             "artist": "Dan + Shay",
             "image": "https://charts-static.billboard.com/img/2013/10/dan-shay-rcl-180x180.jpg",
@@ -1914,7 +1901,7 @@
         },
         {
             "status": "Steady",
-            "rank": 148,
+            "rank": 147,
             "title": "Beauty Behind The Madness",
             "artist": "The Weeknd",
             "image": "https://charts-static.billboard.com/img/2015/09/the-weeknd-jlk-beautybehindthemadness-8yq-180x180.jpg",
@@ -1927,7 +1914,7 @@
         },
         {
             "status": "Steady",
-            "rank": 149,
+            "rank": 148,
             "title": "Goodbye & Good Riddance",
             "artist": "Juice WRLD",
             "image": "https://charts-static.billboard.com/img/2018/06/juice-wrld-as8-goodbyegoodriddance-xzq-180x180.jpg",
@@ -1940,7 +1927,7 @@
         },
         {
             "status": "Steady",
-            "rank": 150,
+            "rank": 149,
             "title": "Nothing Was The Same",
             "artist": "Drake",
             "image": "https://charts-static.billboard.com/img/2013/10/drake-v3o-nothingwasthesame-tr6-180x180.jpg",
@@ -1950,6 +1937,19 @@
             "debut_position": 1,
             "debut_date": "2013-10-12",
             "peak_date": "2013-10-12"
+        },
+        {
+            "status": "Steady",
+            "rank": 150,
+            "title": "Am I The Drama?",
+            "artist": "Cardi B",
+            "image": "https://charts-static.billboard.com/img/2025/10/cardi-b-tfu-amithedramaX-n71-180x180.jpg",
+            "last_week": null,
+            "peak_position": 1,
+            "weeks_on_chart": null,
+            "debut_position": 1,
+            "debut_date": "2025-10-04",
+            "peak_date": "2025-10-04"
         },
         {
             "status": "Steady",
@@ -1967,19 +1967,6 @@
         {
             "status": "Steady",
             "rank": 152,
-            "title": "Am I The Drama?",
-            "artist": "Cardi B",
-            "image": "https://charts-static.billboard.com/img/2025/10/cardi-b-tfu-amithedramaX-n71-180x180.jpg",
-            "last_week": null,
-            "peak_position": 1,
-            "weeks_on_chart": null,
-            "debut_position": 1,
-            "debut_date": "2025-10-04",
-            "peak_date": "2025-10-04"
-        },
-        {
-            "status": "Steady",
-            "rank": 153,
             "title": "That's Just Me",
             "artist": "Riley Green",
             "image": "https://charts-static.billboard.com/img/2026/09/thats-just-meyji-180x180.jpg",
@@ -1992,7 +1979,7 @@
         },
         {
             "status": "Steady",
-            "rank": 154,
+            "rank": 153,
             "title": "Don't Mind If I Do",
             "artist": "Riley Green",
             "image": "https://charts-static.billboard.com/img/2024/11/riley-green-flo-dontmindifido-oop-180x180.jpg",
@@ -2005,7 +1992,7 @@
         },
         {
             "status": "Steady",
-            "rank": 155,
+            "rank": 154,
             "title": "Abbey Road",
             "artist": "The Beatles",
             "image": "https://charts-static.billboard.com/img/1969/10/the-beatles-dbn-abbeyroad-rrz-180x180.jpg",
@@ -2018,7 +2005,7 @@
         },
         {
             "status": "Steady",
-            "rank": 156,
+            "rank": 155,
             "title": "Greatest Hits",
             "artist": "Tom Petty And The Heartbreakers",
             "image": "https://charts-static.billboard.com/img/1993/12/tom-petty-and-the-heartbreakers-l0r-greatesthits-pwa-180x180.jpg",
@@ -2031,7 +2018,7 @@
         },
         {
             "status": "Steady",
-            "rank": 157,
+            "rank": 156,
             "title": "I Never Liked You",
             "artist": "Future",
             "image": "https://charts-static.billboard.com/img/2022/05/future-ruj-ineverlikedyou-m49-180x180.jpg",
@@ -2044,7 +2031,7 @@
         },
         {
             "status": "Steady",
-            "rank": 158,
+            "rank": 157,
             "title": "111XPANTIA",
             "artist": "Fuerza Regida",
             "image": "https://charts-static.billboard.com/img/2025/05/fuerzaregida-1nc-111xpantia-e39-180x180.jpg",
@@ -2057,7 +2044,7 @@
         },
         {
             "status": "Steady",
-            "rank": 159,
+            "rank": 158,
             "title": "Fallen",
             "artist": "Evanescence",
             "image": "https://charts-static.billboard.com/img/2003/03/evanescence-qx6-fallen-163-180x180.jpg",
@@ -2070,7 +2057,7 @@
         },
         {
             "status": "Steady",
-            "rank": 160,
+            "rank": 159,
             "title": "Greatest Hits, Vol. I & II",
             "artist": "Billy Joel",
             "image": "https://charts-static.billboard.com/img/1985/07/billy-joel-b07-greatesthitsvoliii-xmo-180x180.jpg",
@@ -2083,7 +2070,7 @@
         },
         {
             "status": "Steady",
-            "rank": 161,
+            "rank": 160,
             "title": "Break The Cycle",
             "artist": "Staind",
             "image": "https://charts-static.billboard.com/img/2001/06/staind-htx-breakthecycle-p7h-180x180.jpg",
@@ -2096,7 +2083,7 @@
         },
         {
             "status": "Re-Entry",
-            "rank": 162,
+            "rank": 161,
             "title": "The Beach Boys' Christmas Album",
             "artist": "The Beach Boys",
             "image": "https://charts-static.billboard.com/img/2018/01/the-beach-boys-000-thebeachboyschristmasalbum-hvo-180x180.jpg",
@@ -2109,7 +2096,7 @@
         },
         {
             "status": "Steady",
-            "rank": 163,
+            "rank": 162,
             "title": "Mud",
             "artist": "Remi Wolf",
             "image": "https://charts-static.billboard.com/img/2026/10/mudh7x-180x180.jpg",
@@ -2122,7 +2109,7 @@
         },
         {
             "status": "Steady",
-            "rank": 164,
+            "rank": 163,
             "title": "Ultraviolence",
             "artist": "Lana Del Rey",
             "image": "https://charts-static.billboard.com/img/2011/10/lana-del-rey-kvp-180x180.jpg",
@@ -2135,7 +2122,7 @@
         },
         {
             "status": "Re-Entry",
-            "rank": 165,
+            "rank": 164,
             "title": "Imagine",
             "artist": "John Lennon",
             "image": "https://charts-static.billboard.com/img/1969/02/john-lennon-36u-180x180.jpg",
@@ -2148,7 +2135,7 @@
         },
         {
             "status": "Re-Entry",
-            "rank": 166,
+            "rank": 165,
             "title": "The Ghosts Of Christmas Eve",
             "artist": "Trans-Siberian Orchestra",
             "image": "https://charts-static.billboard.com/img/1996/01/trans-siberian-orchestra-j7x-180x180.jpg",
@@ -2161,7 +2148,7 @@
         },
         {
             "status": "Steady",
-            "rank": 167,
+            "rank": 166,
             "title": "Dr. Seuss' How The Grinch Stole Christmas!",
             "artist": "Soundtrack",
             "image": "https://charts-static.billboard.com/img/2013/11/soundtrack-000-drseusshowthegrinchstolechristmas-yp1-180x180.jpg",
@@ -2174,7 +2161,7 @@
         },
         {
             "status": "Steady",
-            "rank": 168,
+            "rank": 167,
             "title": "BETTER OVER TIME",
             "artist": "BigXthaPlug",
             "image": "https://charts-static.billboard.com/img/2026/11/better-over-timegib-180x180.jpg",
@@ -2187,7 +2174,7 @@
         },
         {
             "status": "Steady",
-            "rank": 169,
+            "rank": 168,
             "title": "Swag",
             "artist": "Justin Bieber",
             "image": "https://charts-static.billboard.com/img/2025/07/justin-bieber-dj8-swag-1n1-180x180.jpg",
@@ -2200,7 +2187,7 @@
         },
         {
             "status": "Re-Entry",
-            "rank": 170,
+            "rank": 169,
             "title": "Dangerous Woman",
             "artist": "Ariana Grande",
             "image": "https://charts-static.billboard.com/img/2016/06/ariana-grande-i9s-dangerouswoman-9qr-180x180.jpg",
@@ -2213,7 +2200,7 @@
         },
         {
             "status": "Steady",
-            "rank": 171,
+            "rank": 170,
             "title": "This & That",
             "artist": "Stray Kids",
             "image": "https://charts-static.billboard.com/img/2026/08/this--thate8w-180x180.jpg",
@@ -2226,7 +2213,7 @@
         },
         {
             "status": "Steady",
-            "rank": 172,
+            "rank": 171,
             "title": "Metallica",
             "artist": "Metallica",
             "image": "https://charts-static.billboard.com/img/1991/08/metallica-dcc-metallica-3rm-180x180.jpg",
@@ -2239,7 +2226,7 @@
         },
         {
             "status": "Re-Entry",
-            "rank": 173,
+            "rank": 172,
             "title": "McCartney II",
             "artist": "Paul McCartney",
             "image": "https://charts-static.billboard.com/img/1980/06/paul-mccartney-grq-mccartneyii-6mp-180x180.jpg",
@@ -2252,7 +2239,7 @@
         },
         {
             "status": "Steady",
-            "rank": 174,
+            "rank": 173,
             "title": "GOLDEN HOUR : Part.6 (EP)",
             "artist": "ATEEZ",
             "image": "https://charts-static.billboard.com/img/2026/11/golden-hour--partaqt.6---epaqt-180x180.jpg",
@@ -2265,7 +2252,7 @@
         },
         {
             "status": "Steady",
-            "rank": 175,
+            "rank": 174,
             "title": "Grace",
             "artist": "Jeff Buckley",
             "image": "https://charts-static.billboard.com/img/1995/04/jeff-buckley-7gq-grace-vir-180x180.jpg",
@@ -2278,7 +2265,7 @@
         },
         {
             "status": "Steady",
-            "rank": 176,
+            "rank": 175,
             "title": "I'm So Happy",
             "artist": "Ms. Rachel",
             "image": "https://charts-static.billboard.com/img/2026/10/im-so-happyw34-180x180.jpg",
@@ -2291,7 +2278,7 @@
         },
         {
             "status": "Steady",
-            "rank": 177,
+            "rank": 176,
             "title": "Lover",
             "artist": "Taylor Swift",
             "image": "https://charts-static.billboard.com/img/2019/09/taylor-swift-vug-lover-a0i-180x180.jpg",
@@ -2304,7 +2291,7 @@
         },
         {
             "status": "Steady",
-            "rank": 178,
+            "rank": 177,
             "title": "DAMN.",
             "artist": "Kendrick Lamar",
             "image": "https://charts-static.billboard.com/img/2017/05/kendrick-lamar-2un-damn-aqz-180x180.jpg",
@@ -2317,7 +2304,7 @@
         },
         {
             "status": "Steady",
-            "rank": 179,
+            "rank": 178,
             "title": "Greatest Hits",
             "artist": "Guns N' Roses",
             "image": "https://charts-static.billboard.com/img/2004/04/guns-n-roses-8ud-greatesthits-8yv-180x180.jpg",
@@ -2330,7 +2317,7 @@
         },
         {
             "status": "Steady",
-            "rank": 180,
+            "rank": 179,
             "title": "This One's For You",
             "artist": "Luke Combs",
             "image": "https://charts-static.billboard.com/img/2017/06/luke-combs-s5l-thisonesforyou-tp1-180x180.jpg",
@@ -2343,7 +2330,7 @@
         },
         {
             "status": "Steady",
-            "rank": 181,
+            "rank": 180,
             "title": "Zach Bryan",
             "artist": "Zach Bryan",
             "image": "https://charts-static.billboard.com/img/2023/09/zachbryan-bqn-zachbryan-ldh-180x180.jpg",
@@ -2356,7 +2343,7 @@
         },
         {
             "status": "Steady",
-            "rank": 182,
+            "rank": 181,
             "title": "GNX",
             "artist": "Kendrick Lamar",
             "image": "https://charts-static.billboard.com/img/2024/12/kendrick-lamar-2un-gnx-2n7-180x180.jpg",
@@ -2369,7 +2356,7 @@
         },
         {
             "status": "Steady",
-            "rank": 183,
+            "rank": 182,
             "title": "My Beautiful Dark Twisted Fantasy",
             "artist": "Kanye West",
             "image": "https://charts-static.billboard.com/img/2010/12/kanye-west-0wf-mybeautifuldarktwistedfantasy-a44-180x180.jpg",
@@ -2382,7 +2369,7 @@
         },
         {
             "status": "Re-Entry",
-            "rank": 184,
+            "rank": 183,
             "title": "A Very Jonas Christmas Movie (Soundtrack)",
             "artist": "Jonas Brothers",
             "image": "https://charts-static.billboard.com/img/2025/11/jonas-brothers-f8u-averyjonaschristmasmoviesoundtrack-yht-180x180.jpg",
@@ -2395,7 +2382,7 @@
         },
         {
             "status": "Re-Entry",
-            "rank": 185,
+            "rank": 184,
             "title": "Home Alone",
             "artist": "Soundtrack",
             "image": "https://charts-static.billboard.com/img/2017/12/soundtrack-000-homealone-74u-180x180.jpg",
@@ -2408,7 +2395,7 @@
         },
         {
             "status": "Steady",
-            "rank": 186,
+            "rank": 185,
             "title": "Submarine",
             "artist": "The Marias",
             "image": "https://charts-static.billboard.com/img/2024/06/themarias-mjs-submarine-s22-180x180.jpg",
@@ -2421,7 +2408,7 @@
         },
         {
             "status": "Steady",
-            "rank": 187,
+            "rank": 186,
             "title": "More Life",
             "artist": "Drake",
             "image": "https://charts-static.billboard.com/img/2017/04/drake-v3o-morelife-8b4-180x180.jpg",
@@ -2434,7 +2421,7 @@
         },
         {
             "status": "Steady",
-            "rank": 188,
+            "rank": 187,
             "title": "Dying In This House",
             "artist": "Mack Geiger",
             "image": "https://charts-static.billboard.com/img/2026/11/dying-in-this-housewsv-180x180.jpg",
@@ -2447,7 +2434,7 @@
         },
         {
             "status": "Steady",
-            "rank": 189,
+            "rank": 188,
             "title": "Their Greatest Hits 1971-1975",
             "artist": "Eagles",
             "image": "https://charts-static.billboard.com/img/1976/03/eagles-3gb-theirgreatesthits19711975-tz3-180x180.jpg",
@@ -2460,7 +2447,7 @@
         },
         {
             "status": "Re-Entry",
-            "rank": 190,
+            "rank": 189,
             "title": "Artist",
             "artist": "A Boogie wit da Hoodie",
             "image": "https://charts-static.billboard.com/img/2016/07/a-boogie-wit-da-hoodie-g68-180x180.jpg",
@@ -2473,7 +2460,7 @@
         },
         {
             "status": "Re-Entry",
-            "rank": 191,
+            "rank": 190,
             "title": "A Legendary Christmas",
             "artist": "John Legend",
             "image": "https://charts-static.billboard.com/img/2018/11/john-legend-0xg-alegendarychristmas-vtc-180x180.jpg",
@@ -2486,7 +2473,7 @@
         },
         {
             "status": "Steady",
-            "rank": 192,
+            "rank": 191,
             "title": "Beautiful Chaos (EP)",
             "artist": "KATSEYE",
             "image": "https://charts-static.billboard.com/img/2025/07/katseye-xrz-beautifulchaosep-vb1-180x180.jpg",
@@ -2499,7 +2486,7 @@
         },
         {
             "status": "Steady",
-            "rank": 193,
+            "rank": 192,
             "title": "Traveller",
             "artist": "Chris Stapleton",
             "image": "https://charts-static.billboard.com/img/2015/05/chris-stapleton-igf-traveller-k57-180x180.jpg",
@@ -2512,7 +2499,7 @@
         },
         {
             "status": "Steady",
-            "rank": 194,
+            "rank": 193,
             "title": "After Hours",
             "artist": "The Weeknd",
             "image": "https://charts-static.billboard.com/img/2020/04/the-weeknd-jlk-afterhours-r65-180x180.jpg",
@@ -2525,7 +2512,7 @@
         },
         {
             "status": "Steady",
-            "rank": 195,
+            "rank": 194,
             "title": "SIS (Soft Is Strong) (EP)",
             "artist": "KATSEYE",
             "image": "https://charts-static.billboard.com/img/2024/08/katseye-xrz-sissoftisstrongep-sp1-180x180.jpg",
@@ -2535,6 +2522,19 @@
             "debut_position": 119,
             "debut_date": "2024-08-31",
             "peak_date": "2025-12-06"
+        },
+        {
+            "status": "Re-Entry",
+            "rank": 195,
+            "title": "The Dean Martin Christmas Album",
+            "artist": "Dean Martin",
+            "image": "https://charts-static.billboard.com/img/2017/12/dean-martin-mm0-180x180.jpg",
+            "last_week": null,
+            "peak_position": 18,
+            "weeks_on_chart": null,
+            "debut_position": 186,
+            "debut_date": "2017-12-23",
+            "peak_date": "2026-01-03"
         },
         {
             "status": "Steady",
