@@ -2355,8 +2355,21 @@
             "peak_date": "2007-12-08"
         },
         {
-            "status": "Steady",
+            "status": "Re-Entry",
             "rank": 182,
+            "title": "A Drummer Boy Christmas",
+            "artist": "for KING & COUNTRY",
+            "image": "https://charts-static.billboard.com/img/2020/11/forkingcountry-mtc-adrummerboychristmas-9lz-180x180.jpg",
+            "last_week": null,
+            "peak_position": 50,
+            "weeks_on_chart": null,
+            "debut_position": 50,
+            "debut_date": "2020-11-14",
+            "peak_date": "2020-11-14"
+        },
+        {
+            "status": "Steady",
+            "rank": 183,
             "title": "That's Just Me",
             "artist": "Riley Green",
             "image": "https://charts-static.billboard.com/img/2026/09/thats-just-meyji-180x180.jpg",
@@ -2369,7 +2382,7 @@
         },
         {
             "status": "Steady",
-            "rank": 183,
+            "rank": 184,
             "title": "Young Manhood And Other Donatable Organs",
             "artist": "Zach Bryan",
             "image": "https://charts-static.billboard.com/img/2026/10/young-manhood-and-other-donatable-organs-1jxi-180x180.jpg",
@@ -2382,7 +2395,7 @@
         },
         {
             "status": "Steady",
-            "rank": 184,
+            "rank": 185,
             "title": "Lover",
             "artist": "Taylor Swift",
             "image": "https://charts-static.billboard.com/img/2019/09/taylor-swift-vug-lover-a0i-180x180.jpg",
@@ -2395,7 +2408,7 @@
         },
         {
             "status": "Steady",
-            "rank": 185,
+            "rank": 186,
             "title": "Greatest Hits",
             "artist": "Guns N' Roses",
             "image": "https://charts-static.billboard.com/img/2004/04/guns-n-roses-8ud-greatesthits-8yv-180x180.jpg",
@@ -2408,7 +2421,7 @@
         },
         {
             "status": "Steady",
-            "rank": 186,
+            "rank": 187,
             "title": "Don't Mind If I Do",
             "artist": "Riley Green",
             "image": "https://charts-static.billboard.com/img/2024/11/riley-green-flo-dontmindifido-oop-180x180.jpg",
@@ -2421,7 +2434,7 @@
         },
         {
             "status": "Steady",
-            "rank": 187,
+            "rank": 188,
             "title": "Zach Bryan",
             "artist": "Zach Bryan",
             "image": "https://charts-static.billboard.com/img/2023/09/zachbryan-bqn-zachbryan-ldh-180x180.jpg",
@@ -2434,7 +2447,7 @@
         },
         {
             "status": "Steady",
-            "rank": 188,
+            "rank": 189,
             "title": "THE JESUS GENERATION",
             "artist": "Forrest Frank",
             "image": "https://charts-static.billboard.com/img/2026/12/the-jesus-generationhod-180x180.jpg",
@@ -2447,7 +2460,7 @@
         },
         {
             "status": "Steady",
-            "rank": 189,
+            "rank": 190,
             "title": "This One's For You",
             "artist": "Luke Combs",
             "image": "https://charts-static.billboard.com/img/2017/06/luke-combs-s5l-thisonesforyou-tp1-180x180.jpg",
@@ -2460,7 +2473,7 @@
         },
         {
             "status": "Re-Entry",
-            "rank": 190,
+            "rank": 191,
             "title": "RIOT!",
             "artist": "Paramore",
             "image": "https://charts-static.billboard.com/img/2007/06/paramore-bmh-riot-scb-180x180.jpg",
@@ -2473,7 +2486,7 @@
         },
         {
             "status": "Re-Entry",
-            "rank": 191,
+            "rank": 192,
             "title": "The Lockdown Sessions",
             "artist": "Elton John",
             "image": "https://charts-static.billboard.com/img/2021/11/elton-john-0rc-thelockdownsessions-xe4-180x180.jpg",
@@ -2486,7 +2499,7 @@
         },
         {
             "status": "Steady",
-            "rank": 192,
+            "rank": 193,
             "title": "GNX",
             "artist": "Kendrick Lamar",
             "image": "https://charts-static.billboard.com/img/2024/12/kendrick-lamar-2un-gnx-2n7-180x180.jpg",
@@ -2499,7 +2512,7 @@
         },
         {
             "status": "Steady",
-            "rank": 193,
+            "rank": 194,
             "title": "After Hours",
             "artist": "The Weeknd",
             "image": "https://charts-static.billboard.com/img/2020/04/the-weeknd-jlk-afterhours-r65-180x180.jpg",
@@ -2512,7 +2525,7 @@
         },
         {
             "status": "Steady",
-            "rank": 194,
+            "rank": 195,
             "title": "GOLDEN HOUR : Part.6 (EP)",
             "artist": "ATEEZ",
             "image": "https://charts-static.billboard.com/img/2026/11/golden-hour--partaqt.6---epaqt-180x180.jpg",
@@ -2525,7 +2538,7 @@
         },
         {
             "status": "Steady",
-            "rank": 195,
+            "rank": 196,
             "title": "I'm So Happy",
             "artist": "Ms. Rachel",
             "image": "https://charts-static.billboard.com/img/2026/10/im-so-happyw34-180x180.jpg",
@@ -2538,7 +2551,7 @@
         },
         {
             "status": "Steady",
-            "rank": 196,
+            "rank": 197,
             "title": "Submarine",
             "artist": "The Marias",
             "image": "https://charts-static.billboard.com/img/2024/06/themarias-mjs-submarine-s22-180x180.jpg",
@@ -2551,7 +2564,7 @@
         },
         {
             "status": "Steady",
-            "rank": 197,
+            "rank": 198,
             "title": "My Beautiful Dark Twisted Fantasy",
             "artist": "Kanye West",
             "image": "https://charts-static.billboard.com/img/2010/12/kanye-west-0wf-mybeautifuldarktwistedfantasy-a44-180x180.jpg",
@@ -2564,7 +2577,7 @@
         },
         {
             "status": "Steady",
-            "rank": 198,
+            "rank": 199,
             "title": "Greatest Hits",
             "artist": "2Pac",
             "image": "https://charts-static.billboard.com/img/1998/12/2pac-u29-greatesthits-j5w-180x180.jpg",
@@ -2577,7 +2590,7 @@
         },
         {
             "status": "Re-Entry",
-            "rank": 199,
+            "rank": 200,
             "title": "Weezer",
             "artist": "Weezer",
             "image": "https://charts-static.billboard.com/img/1994/08/weezer-qn6-weezer-20p-180x180.jpg",
@@ -2587,19 +2600,6 @@
             "debut_position": 170,
             "debut_date": "1994-08-27",
             "peak_date": "1995-02-04"
-        },
-        {
-            "status": "Re-Entry",
-            "rank": 200,
-            "title": "Sublime",
-            "artist": "Sublime",
-            "image": "https://charts-static.billboard.com/img/1996/08/sublime-qlj-sublime-l3o-180x180.jpg",
-            "last_week": null,
-            "peak_position": 13,
-            "weeks_on_chart": null,
-            "debut_position": 62,
-            "debut_date": "1996-08-17",
-            "peak_date": "1997-07-26"
         }
     ]
 }
